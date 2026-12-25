@@ -1,0 +1,124 @@
+{
+  "best_model": "formula_plus_correction",
+  "features": [
+    "fc_cloud_low",
+    "fc_cloud_mid",
+    "fc_cloud_high",
+    "fc_humidity",
+    "fc_visibility_m",
+    "fc_wind_kmh",
+    "fc_dew_spread_c",
+    "fc_pressure_hpa",
+    "moon_illumination",
+    "moon_fraction_up",
+    "bortle",
+    "sun_min_alt",
+    "latitude",
+    "longitude",
+    "month",
+    "baseline_score"
+  ],
+  "valid_start": "2026-01-01",
+  "test_start": "2026-06-01",
+  "train_nights": 13230,
+  "test_nights": 2730,
+  "baseline_valid_mae": 0.352,
+  "baseline_test_mae": 0.288,
+  "models": {
+    "random_forest": {
+      "valid_mae": 0.287,
+      "train_mae": 0.227,
+      "test_mae": 0.265
+    },
+    "gradient_boosting": {
+      "valid_mae": 0.27,
+      "train_mae": 0.197,
+      "test_mae": 0.251
+    },
+    "formula_plus_correction": {
+      "valid_mae": 0.255,
+      "train_mae": 0.189,
+      "test_mae": 0.239
+    }
+  },
+  "test_mae_by_place": {
+    "Ghat": {
+      "formula": 0.0,
+      "model": 0.019
+    },
+    "Finse Hardangervidda": {
+      "formula": 0.053,
+      "model": 0.101
+    },
+    "Tromso": {
+      "formula": 0.056,
+      "model": 0.045
+    },
+    "Oslo": {
+      "formula": 0.057,
+      "model": 0.08
+    },
+    "Stockholm": {
+      "formula": 0.062,
+      "model": 0.083
+    },
+    "Abisko": {
+      "formula": 0.139,
+      "model": 0.118
+    },
+    "Madrid": {
+      "formula": 0.18,
+      "model": 0.119
+    },
+    "Granada": {
+      "formula": 0.259,
+      "model": 0.17
+    },
+    "London": {
+      "formula": 0.277,
+      "model": 0.217
+    },
+    "Oland Ottenby": {
+      "formula": 0.307,
+      "model": 0.27
+    },
+    "Ghardaia": {
+      "formula": 0.322,
+      "model": 0.174
+    },
+    "Algiers": {
+      "formula": 0.498,
+      "model": 0.318
+    },
+    "Bath": {
+      "formula": 0.548,
+      "model": 0.423
+    },
+    "Kielder Observatory": {
+      "formula": 0.58,
+      "model": 0.498
+    },
+    "Roque de los Muchachos La Palma": {
+      "formula": 0.987,
+      "model": 0.957
+    }
+  },
+  "importance": {
+    "baseline_score": 2.2055,
+    "latitude": 0.0736,
+    "fc_humidity": 0.0535,
+    "fc_cloud_low": 0.0509,
+    "longitude": 0.031,
+    "fc_cloud_mid": 0.0292,
+    "fc_visibility_m": 0.0257,
+    "fc_dew_spread_c": 0.0222,
+    "sun_min_alt": 0.0095,
+    "fc_wind_kmh": 0.009,
+    "bortle": 0.0046,
+    "moon_fraction_up": 0.0027,
+    "moon_illumination": 0.0016,
+    "fc_cloud_high": 0.0013,
+    "fc_pressure_hpa": -0.0001,
+    "month": -0.001
+  }
+}

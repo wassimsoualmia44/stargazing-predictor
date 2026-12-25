@@ -12,9 +12,13 @@ __pycache__/
 # Jupyter
 .ipynb_checkpoints/
 
-# Big/generated files (remove a line if you DO want to commit it)
+# Big/generated files. models/model.joblib is the exception: the live app needs it
 *.joblib
 *.pkl
+!models/model.joblib
 
 # Database (rebuilt by the scripts, too big for GitHub)
 stargazing.db
+
+# Ratings downloaded from the live app (people's own data, keep it off GitHub)
+data/app_ratings.csv
