@@ -29,6 +29,7 @@ CREATE TABLE IF NOT EXISTS moon_nightly (
     night_date      TEXT NOT NULL,
     illumination    REAL NOT NULL,
     fraction_up     REAL NOT NULL,
+    sun_min_alt     REAL,                  -- lowest Sun altitude 21:00-02:00, degrees (-18 or lower = fully dark)
     PRIMARY KEY (location_id, night_date)
 );
 
@@ -47,6 +48,7 @@ CREATE TABLE IF NOT EXISTS nightly_features (
     moon_illumination  REAL,
     moon_fraction_up   REAL,
     bortle             REAL,
+    sun_min_alt        REAL,
     baseline_score     REAL,
     true_score         REAL,
     PRIMARY KEY (location_id, night_date)
@@ -59,5 +61,6 @@ CREATE TABLE IF NOT EXISTS user_ratings (
     rating           INTEGER NOT NULL CHECK (rating BETWEEN 0 AND 10),
     predicted_score  REAL,
     comment          TEXT,
-    created_at       TEXT DEFAULT CURRENT_TIMESTAMP
+    created_at       TEXT DEFAULT CURRENT_TIMESTAMP,
+    features_json    TEXT                  -- the exact inputs the model saw, saved for retraining
 );
