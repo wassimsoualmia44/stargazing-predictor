@@ -1,0 +1,16 @@
+name,latitude,longitude,bortle,timezone
+London,51.5074,-0.1278,8.5,Europe/London
+Bath,51.3811,-2.3590,4,Europe/London
+Kielder Observatory,55.2320,-2.6170,3,Europe/London
+Stockholm,59.3293,18.0686,8.5,Europe/Stockholm
+Oland Ottenby,56.2000,16.4000,2,Europe/Stockholm
+Abisko,68.3495,18.8312,4,Europe/Stockholm
+Oslo,59.9139,10.7522,8.5,Europe/Oslo
+Tromso,69.6492,18.9553,8.5,Europe/Oslo
+Finse Hardangervidda,60.6020,7.5040,2,Europe/Oslo
+Madrid,40.4168,-3.7038,8.5,Europe/Madrid
+Granada,37.1773,-3.5986,7,Europe/Madrid
+Roque de los Muchachos La Palma,28.7543,-17.8820,2,Atlantic/Canary
+Algiers,36.7538,3.0588,8.5,Africa/Algiers
+Ghardaia,32.4909,3.6735,6,Africa/Algiers
+Ghat,24.09098,8.47699,1,Africa/Algiers

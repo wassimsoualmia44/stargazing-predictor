@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environment
+.venv/
+
+# Secrets (API keys etc.)
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Big/generated files (remove a line if you DO want to commit it)
+*.joblib
+*.pkl
+
+# Database (rebuilt by the scripts, too big for GitHub)
+stargazing.db
